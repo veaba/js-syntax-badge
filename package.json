@@ -1,6 +1,6 @@
 {
   "name": "es-syntax-badge",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "displayName": "ES Syntax Badge",
   "description": "Badge for showing which ES syntax features are supported by a browser",
   "publisher": "veaba",
